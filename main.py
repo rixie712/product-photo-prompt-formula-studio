@@ -1,7 +1,7 @@
 import os
 
-# Sharpened draft: concrete details added.
-ENTRY = "FORMULA: Studio e-commerce photo of [product, material, colour] on [background], [angle], [lens], [lighting], [style]; sharp label, true colours, soft shadow, no props. EXAMPLE: a sage ceramic mug on white paper, 45-degree angle, 85mm, softbox, catalogue style."
+# One reusable fill-in prompt formula plus one filled example for studio e-commerce product photos.
+ENTRY = "FORMULA: Studio e-commerce photo of [product, material, colour] on [background], [angle], [lens], [lighting], [style]; sharp label, true colours, soft contact shadow, no props, no hands, no text. Swap only the brackets.\nEXAMPLE: Studio e-commerce photo of a matte sage ceramic mug on warm white seamless paper, 45-degree hero angle, 85mm lens, large softbox from upper left plus white bounce card, clean premium catalogue style; sharp glaze, true colour, soft contact shadow, no props, no hands, no text."
 
 
 def main():
