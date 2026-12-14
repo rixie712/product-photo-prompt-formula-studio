@@ -1,7 +1,7 @@
 import os
 
-# First draft of the entry.
-ENTRY = "FORMULA: Studio photo of [product] on [background], [angle], [lens], [lighting], [style]."
+# Sharpened draft: concrete details added.
+ENTRY = "FORMULA: Studio e-commerce photo of [product, material, colour] on [background], [angle], [lens], [lighting], [style]; sharp label, true colours, soft shadow, no props. EXAMPLE: a sage ceramic mug on white paper, 45-degree angle, 85mm, softbox, catalogue style."
 
 
 def main():
